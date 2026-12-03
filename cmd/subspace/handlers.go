@@ -395,7 +395,7 @@ func profileAddHandler(w *Web) {
 		ipspeer = "127.0.1.1/32"
 	}
 	if allowedips == "no" {
-		allowedips = "10.0.0.0/16"
+		allowedips = "10.0.0.0/16,13.51.119.77/32,13.53.64.106/32,16.170.125.53/32,13.49.121.50/32,13.51.210.162/32,13.49.7.195/32"
 	}
 	if name == "" {
 		w.Redirect("/?error=profilename")
